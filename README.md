@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Ertuğrul
 
-<!--
-**Ertugrul96/Ertugrul96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer in Istanbul. I make HTML5 playable ads and mobile games.
 
-Here are some ideas to get you started:
+- **Now:** HTML5 Game Developer at PlayableX
+- **Web:** TypeScript, PixiJS, Three.js, WebGL
+- **Mobile:** Unity, C#, Flutter
+- **Before:** Playable Factory, Gitberry, Sonicmob
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Play something I made
+
+**[Blink](https://ertugrul96.github.io/blink-playable/)** is a one-tap timing game with 100 levels. [Source code](https://github.com/Ertugrul96/blink-playable)
+
+[![Blink gameplay](https://raw.githubusercontent.com/Ertugrul96/blink-playable/main/docs/preview.gif)](https://ertugrul96.github.io/blink-playable/)
+
+[LinkedIn](https://www.linkedin.com/in/ertu%C4%9Frul-%C5%9Fenbalc%C4%B1-b1b539200/) · ertugrulsenbalci96@gmail.com
