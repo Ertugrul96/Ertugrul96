@@ -13,7 +13,7 @@ Click a game to play it in the browser.
 
 | [Shadow Sultan](https://ertugrul96.github.io/shadow-sultan/) | [Blink](https://ertugrul96.github.io/blink-playable/) | [Cats Hate Water](https://ertugrul96.github.io/cats-hate-water/) |
 | :---: | :---: | :---: |
-| [<img src="https://raw.githubusercontent.com/Ertugrul96/shadow-sultan/main/docs/preview.gif?v=2" width="240" alt="Shadow Sultan gameplay">](https://ertugrul96.github.io/shadow-sultan/) | [<img src="https://raw.githubusercontent.com/Ertugrul96/blink-playable/main/docs/preview.gif?v=4" width="240" alt="Blink gameplay">](https://ertugrul96.github.io/blink-playable/) | [<img src="https://raw.githubusercontent.com/Ertugrul96/cats-hate-water/main/docs/preview.gif?v=2" width="240" alt="Cats Hate Water gameplay">](https://ertugrul96.github.io/cats-hate-water/) |
+| [<img src="https://raw.githubusercontent.com/Ertugrul96/shadow-sultan/main/docs/preview.gif?v=3" width="240" alt="Shadow Sultan gameplay">](https://ertugrul96.github.io/shadow-sultan/) | [<img src="https://raw.githubusercontent.com/Ertugrul96/blink-playable/main/docs/preview.gif?v=4" width="240" alt="Blink gameplay">](https://ertugrul96.github.io/blink-playable/) | [<img src="https://raw.githubusercontent.com/Ertugrul96/cats-hate-water/main/docs/preview.gif?v=2" width="240" alt="Cats Hate Water gameplay">](https://ertugrul96.github.io/cats-hate-water/) |
 | Move the lamp. He walks on the shadows. | Tap when the ball gets there. Even when you cannot see it. | Lightning shows the way. Climb it from memory. |
 | [Source code](https://github.com/Ertugrul96/shadow-sultan) | [Source code](https://github.com/Ertugrul96/blink-playable) | [Source code](https://github.com/Ertugrul96/cats-hate-water) |
 
