@@ -11,10 +11,10 @@ Game developer in Istanbul. I make HTML5 playable ads and mobile games.
 
 Click a game to play it in the browser.
 
-| [Blink](https://ertugrul96.github.io/blink-playable/) | [Cats Hate Water](https://ertugrul96.github.io/cats-hate-water/) |
-| :---: | :---: |
-| [<img src="https://raw.githubusercontent.com/Ertugrul96/blink-playable/main/docs/preview.gif?v=2" width="270" alt="Blink gameplay">](https://ertugrul96.github.io/blink-playable/) | [<img src="https://raw.githubusercontent.com/Ertugrul96/cats-hate-water/main/docs/preview.gif" width="270" alt="Cats Hate Water gameplay">](https://ertugrul96.github.io/cats-hate-water/) |
-| The room goes dark. Tap when the ball gets there. | Lightning shows the way. Climb it from memory. |
-| [Source code](https://github.com/Ertugrul96/blink-playable) | [Source code](https://github.com/Ertugrul96/cats-hate-water) |
+| [Shadow Sultan](https://ertugrul96.github.io/shadow-sultan/) | [Cats Hate Water](https://ertugrul96.github.io/cats-hate-water/) | [Blink](https://ertugrul96.github.io/blink-playable/) |
+| :---: | :---: | :---: |
+| [<img src="https://raw.githubusercontent.com/Ertugrul96/shadow-sultan/main/docs/preview.gif" width="240" alt="Shadow Sultan gameplay">](https://ertugrul96.github.io/shadow-sultan/) | [<img src="https://raw.githubusercontent.com/Ertugrul96/cats-hate-water/main/docs/preview.gif" width="240" alt="Cats Hate Water gameplay">](https://ertugrul96.github.io/cats-hate-water/) | [<img src="https://raw.githubusercontent.com/Ertugrul96/blink-playable/main/docs/preview.gif?v=3" width="240" alt="Blink gameplay">](https://ertugrul96.github.io/blink-playable/) |
+| Move the lamp. He walks on the shadows. | Lightning shows the way. Climb it from memory. | The room goes dark. Tap when the ball gets there. |
+| [Source code](https://github.com/Ertugrul96/shadow-sultan) | [Source code](https://github.com/Ertugrul96/cats-hate-water) | [Source code](https://github.com/Ertugrul96/blink-playable) |
 
 [LinkedIn](https://www.linkedin.com/in/ertu%C4%9Frul-%C5%9Fenbalc%C4%B1-b1b539200/) · ertugrulsenbalci96@gmail.com
